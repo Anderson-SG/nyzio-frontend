@@ -10,12 +10,12 @@ import {
 import { Logo } from './Logo';
 
 const navItems = [
-  { to: '/', icon: Home, label: 'Home' },
-  { to: '/analise', icon: BarChart3, label: 'Analise' },
-  { to: '/recomendacoes', icon: Zap, label: 'Recomendacoes' },
-  { to: '/integracoes', icon: Cloud, label: 'Integracoes' },
-  { to: '/relatorios', icon: FileText, label: 'Relatorios' },
-  { to: '/configuracoes', icon: Settings, label: 'Configuracoes' },
+  { to: '/dashboard', icon: Home, label: 'Dashboard' },
+  { to: '/analysis', icon: BarChart3, label: 'Analysis' },
+  { to: '/recommendations', icon: Zap, label: 'Recommendations' },
+  { to: '/integrations', icon: Cloud, label: 'Integrations' },
+  { to: '/reports', icon: FileText, label: 'Reports' },
+  { to: '/settings', icon: Settings, label: 'Settings' },
 ];
 
 export function Sidebar() {

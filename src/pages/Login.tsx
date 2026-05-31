@@ -9,8 +9,7 @@ export const Login: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Mock login — navegar para dashboard
-    window.location.href = '/';
+    window.location.href = '/dashboard';
   };
 
   return (
@@ -94,7 +93,7 @@ export const Login: React.FC = () => {
       <p className="mt-6 text-center text-sm text-[#9ca3af]">
         Não tem uma conta?{' '}
         <Link
-          to="/cadastro"
+          to="/signup"
           className="text-[#4f46e5] hover:text-[#6366f1] font-medium transition-colors"
         >
           Crie sua conta

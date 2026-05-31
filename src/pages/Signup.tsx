@@ -18,8 +18,7 @@ export const Signup: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Mock signup — navegar para onboarding/integração
-    window.location.href = '/integracoes';
+    window.location.href = '/dashboard';
   };
 
   return (

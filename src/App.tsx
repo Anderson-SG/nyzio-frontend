@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { AuthLayout } from './components/AuthLayout';
+import { LandingPage } from './pages/LandingPage';
 import { Dashboard } from './pages/Dashboard';
 import { Services } from './pages/Services';
 import { Recommendations } from './pages/Recommendations';
@@ -17,23 +18,26 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
+        {/* Public landing — no sidebar */}
+        <Route path="/" element={<LandingPage />} />
+
         {/* Public auth routes — no sidebar */}
         <Route element={<AuthLayout />}>
           <Route path="/login" element={<Login />} />
-          <Route path="/cadastro" element={<Signup />} />
+          <Route path="/signup" element={<Signup />} />
         </Route>
 
         {/* Protected app routes — with sidebar */}
         <Route element={<Layout />}>
-          <Route path="/" element={<Dashboard />} />
-          <Route path="/analise" element={<Services />} />
-          <Route path="/recomendacoes" element={<Recommendations />} />
-          <Route path="/integracoes" element={<Integrations />} />
-          <Route path="/relatorios" element={<Reports />} />
-          <Route path="/configuracoes" element={<Profile />} />
-          <Route path="/time" element={<Team />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/analysis" element={<Services />} />
+          <Route path="/recommendations" element={<Recommendations />} />
+          <Route path="/integrations" element={<Integrations />} />
+          <Route path="/reports" element={<Reports />} />
+          <Route path="/settings" element={<Profile />} />
+          <Route path="/team" element={<Team />} />
           <Route path="/billing" element={<Billing />} />
-          <Route path="/alertas" element={<Alerts />} />
+          <Route path="/alerts" element={<Alerts />} />
         </Route>
       </Routes>
     </BrowserRouter>
