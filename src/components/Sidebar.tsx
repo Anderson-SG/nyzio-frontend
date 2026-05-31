@@ -7,6 +7,7 @@ import {
   FileText,
   Settings,
 } from 'lucide-react';
+import { Logo } from './Logo';
 
 const navItems = [
   { to: '/', icon: Home, label: 'Home' },
@@ -23,12 +24,8 @@ export function Sidebar() {
 
   return (
     <aside className="w-64 bg-nyzio-card border-r border-nyzio-border flex flex-col min-h-screen">
-      <div className="p-6 flex items-center gap-3">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-          <circle cx="16" cy="16" r="14" fill="#f36500"/>
-          <path d="M10 12 L10 20 M14 10 L14 22 M18 14 L18 22 M22 12 L22 20" stroke="white" strokeWidth="2.5" strokeLinecap="round"/>
-        </svg>
-        <span className="text-xl font-bold text-white">Nyzio</span>
+      <div className="p-6">
+        <Logo size="md" />
       </div>
       <nav className="flex-1 px-3">
         {navItems.map((item) => {
